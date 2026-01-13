@@ -1,13 +1,13 @@
 // Task 1: Array Manipulation Basics:
 
 // 1. Create an empty array called shoppingList.
-/*
+
 let shoppingList = []
-*/
+
 
 //2. Write a function called addItem that takes an item as a parameter and adds it to the shoppingList array.
 // Task2 - 1. Modify the addItem function to only add the item if it is not already in the shoppingList array.
-/*
+
 function addItem(item) {
 	for (let i=0; i < shoppingList.length; i++){
 		if (item === shoppingList[i] ) {
@@ -19,38 +19,37 @@ shoppingList.push(item)
 }
 
 addItem("apple");  // Adds "apple"
-addItem("banana"); // Adds "banana"
-addItem("cherry");  // Adds "cherry"
-addItem("apple");   // Will not add "apple" again
-*/
+//addItem("banana"); // Adds "banana"
+//addItem("cherry");  // Adds "cherry"
+//addItem("apple");   // Will not add "apple" again
 
 
 //3. Write a function called removeLastItem that removes the last item from the shoppingList array.
 
-/*
+
 function removeLastItem() {
 	shoppingList.pop()	
 }
 
 removeLastItem()
-*/
+
 
 
 //4. Write a function called displayList that logs all items in the shoppingList array to the console.
-/*
+
 function displayList() {
 	console.log(shoppingList)
 } 
 
 displayList()
-*/
+
 
 
 // Task 2: Filter and Search an Array
 //1. Please see above "Task2 - 1. Modify the addItem..."
 
 //2. Write a function called filterItems that takes a search term as a parameter and returns all items in the shoppingList that contain that search term (case-insensitive).
-/*
+
 function filterItems(searchTerm){
 
 	searchTerm = searchTerm.toLowerCase()
@@ -68,14 +67,14 @@ function filterItems(searchTerm){
 }
 
 console.log(filterItems("BANANA")) 
-*/
+
 
 //Task 3: Render the List in the Browser
 //1. Create an HTML page with an input field, an “Add Item” button, and an unordered list to display the items. (See 'index.html')
 
 //2. Write a JavaScript function that adds items to the array and updates the displayed list dynamically when the button is clicked.
 
-	let shoppingList = []
+	//let shoppingList = []
 
 	let inputEl = document.querySelector("#itemInput")
 	let inputBtnEl = document.querySelector("#addItemBtn")
